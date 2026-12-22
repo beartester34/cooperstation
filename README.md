@@ -4,7 +4,7 @@
 
 Security reviews for MCP servers and LLM evals. I review one MCP server or one eval suite, prove each bug with a real request, and hand back the fix and a test.
 
-- **MCP Security Review** — $1,200 per server
+- **MCP Security Review** — $1,900 per server
 - **LLM Eval Audit** — $1,200 per eval suite
 - Custom scope by quote
 
